@@ -1,0 +1,6 @@
+{
+  "name": "FreeConnect",
+  "description": "Offline-first peer-to-peer communication, emergency relay, and secure messaging PWA.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": []
+}

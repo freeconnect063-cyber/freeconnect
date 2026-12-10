@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="fc-bg" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071330"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="fc-cyan" x1="28" y1="36" x2="100" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#fc-bg)"/>
+  <rect x="5.5" y="5.5" width="117" height="117" rx="28.5" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M40 31C53 20 75 20 88 31" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M40 97C53 108 75 108 88 97" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M38 64H90" stroke="url(#fc-cyan)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M64 41V87L78 75.5L50 52.5L78 52.5L50 75.5L64 87" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 41L78 52.5" stroke="#22D3EE" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="51" width="22" height="26" rx="7" fill="#0B193D" stroke="url(#fc-cyan)" stroke-width="3.5"/>
+  <circle cx="31" cy="64" r="3.5" fill="#22D3EE"/>
+  <rect x="86" y="51" width="22" height="26" rx="7" fill="#0B193D" stroke="url(#fc-cyan)" stroke-width="3.5"/>
+  <circle cx="97" cy="64" r="3.5" fill="#22D3EE"/>
+</svg>
